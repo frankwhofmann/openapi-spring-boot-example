@@ -1,0 +1,1 @@
+example repository and java project to show the typcial structure of a REST service whose API is defined with an OpenAPI specification document and which is implemented on the basis of Spring Boot RestControllers.
